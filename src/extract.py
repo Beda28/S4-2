@@ -18,3 +18,11 @@ def date(text):
     )
 
     return re.findall(pat, text)
+
+def money(text):
+    pat = r"(?:\d[\d,]*[억만천백십]*\s*)+원|\$\d[\d,]*(?:\.\d+)?"
+    return re.findall(pat, text)
+
+def url(text):
+    pat = r'(?:https?://|www\.)[^\s<>"()]+'
+    return re.findall(pat, text)
