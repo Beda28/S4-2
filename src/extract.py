@@ -1,4 +1,5 @@
 import re
+from src import norm
 
 def email(text):
     pat = r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
@@ -17,7 +18,8 @@ def date(text):
         r")(?!\d)"
     )
 
-    return re.findall(pat, text)
+    res = re.findall(pat, text)
+    return [s for s in res if norm.date(s) is not None]
 
 def money(text):
     pat = r"(?:\d[\d,]*[억만천백십]*\s*)+원|\$\d[\d,]*(?:\.\d+)?"
