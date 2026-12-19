@@ -1,0 +1,702 @@
+[
+  {
+    "id": "sent-001",
+    "text": "배송이 빨라서 만족합니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-002",
+    "text": "포장이 깔끔해서 마음에 들어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-003",
+    "text": "상담원이 친절하게 설명해 줬어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-004",
+    "text": "상품 품질이 좋아요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-005",
+    "text": "가격이 합리적이라 추천합니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-006",
+    "text": "교환 절차가 간편해서 편리했어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-007",
+    "text": "문의에 정확하게 답변해 주었습니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-008",
+    "text": "주문한 물건이 안전하게 도착했어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-009",
+    "text": "디자인이 예뻐서 기분이 좋아요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-010",
+    "text": "기대했던 것보다 훌륭합니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-011",
+    "text": "설명이 자세해서 이해하기 쉬웠어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-012",
+    "text": "환불 처리가 신속해서 만족스러웠습니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-013",
+    "text": "직원의 배려가 고마웠어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-014",
+    "text": "화면이 선명해서 보기 편합니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-015",
+    "text": "소재가 부드러워서 착용감이 좋아요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-016",
+    "text": "제품이 튼튼해서 오래 쓸 것 같아요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-017",
+    "text": "예약 과정이 편리했습니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-018",
+    "text": "음식이 신선하고 맛있어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-019",
+    "text": "숙소가 깨끗해서 편안하게 쉬었어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-020",
+    "text": "영화의 결말이 감동적이었습니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-021",
+    "text": "배우들의 연기가 훌륭했어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-022",
+    "text": "음악이 아름다워서 기억에 남습니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-023",
+    "text": "설치가 쉬워서 바로 사용했어요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-024",
+    "text": "담당자가 문제를 해결해 줘서 안심했습니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-025",
+    "text": "선물받은 사람이 좋아해서 뿌듯해요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-026",
+    "text": "색상이 사진과 같아서 만족해요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-027",
+    "text": "크기가 알맞아서 쓰기 좋아요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-028",
+    "text": "사용법이 간단해서 편해요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-029",
+    "text": "업데이트 후 동작이 안정적입니다.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-030",
+    "text": "다시 이용하고 싶은 서비스예요.",
+    "label": 1,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-031",
+    "text": "배송이 느리지 않아서 좋았어요.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-032",
+    "text": "직원이 불친절하지 않아서 편안했습니다.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-033",
+    "text": "가격이 비싸지 않아서 만족합니다.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-034",
+    "text": "사용법이 어렵지 않아서 편해요.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-035",
+    "text": "포장이 허술하지 않아서 안심했어요.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-036",
+    "text": "상품이 나쁘지 않아서 마음에 들어요.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-037",
+    "text": "영화가 지루하지 않아서 즐거웠어요.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-038",
+    "text": "교환 과정이 복잡하지 않아서 좋았습니다.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-039",
+    "text": "화면이 어둡지 않아서 보기 좋아요.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-040",
+    "text": "소음이 심하지 않아서 만족해요.",
+    "label": 1,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-041",
+    "text": "상담원이 매우 친절해요.",
+    "label": 1,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-042",
+    "text": "상품이 정말 마음에 들어요.",
+    "label": 1,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-043",
+    "text": "배송이 아주 빨라서 만족합니다.",
+    "label": 1,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-044",
+    "text": "이 영화는 정말 훌륭합니다.",
+    "label": 1,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-045",
+    "text": "음식이 너무 맛있어서 행복해요.",
+    "label": 1,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-046",
+    "text": "이 상품이 좋지 않은 것은 아닙니다.",
+    "label": 1,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-047",
+    "text": "서비스가 만족스럽지 않은 것은 아니에요.",
+    "label": 1,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-048",
+    "text": "영화가 재미있지 않은 것은 아닙니다.",
+    "label": 1,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-049",
+    "text": "직원이 친절하지 않은 것은 아니에요.",
+    "label": 1,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-050",
+    "text": "음식이 맛있지 않은 것은 아닙니다.",
+    "label": 1,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-051",
+    "text": "배송이 늦어서 실망했습니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-052",
+    "text": "포장이 엉망이라 화가 나요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-053",
+    "text": "상담원이 불친절해서 불쾌했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-054",
+    "text": "상품 품질이 나빠요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-055",
+    "text": "가격이 비싸서 후회합니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-056",
+    "text": "교환 절차가 복잡해서 짜증 났어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-057",
+    "text": "문의 답변이 부정확해서 답답합니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-058",
+    "text": "주문한 물건이 파손되어 도착했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-059",
+    "text": "디자인이 촌스러워서 실망했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-060",
+    "text": "기대했던 것보다 형편없습니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-061",
+    "text": "설명이 모호해서 이해하기 어려웠어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-062",
+    "text": "환불 처리가 느려서 불만입니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-063",
+    "text": "직원의 무례한 태도가 불쾌했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-064",
+    "text": "화면이 흐릿해서 보기 불편합니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-065",
+    "text": "소재가 거칠어서 착용감이 나빠요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-066",
+    "text": "제품이 약해서 금방 망가졌어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-067",
+    "text": "예약 과정에서 오류가 나서 불편했습니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-068",
+    "text": "음식이 상해서 실망했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-069",
+    "text": "숙소가 더러워서 불쾌했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-070",
+    "text": "영화의 결말이 허무했습니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-071",
+    "text": "배우들의 연기가 어색했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-072",
+    "text": "음악이 시끄러워서 괴로웠습니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-073",
+    "text": "설치가 어려워서 답답했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-074",
+    "text": "담당자가 문제를 방치해서 화가 납니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-075",
+    "text": "선물이 망가져서 속상해요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-076",
+    "text": "색상이 사진과 달라서 실망했어요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-077",
+    "text": "크기가 맞지 않아 불편해요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-078",
+    "text": "사용법이 복잡해서 스트레스받아요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-079",
+    "text": "업데이트 후 동작이 불안정합니다.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-080",
+    "text": "다시 이용하고 싶지 않은 서비스예요.",
+    "label": 0,
+    "category": "basic",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-081",
+    "text": "배송이 빠르지 않아서 불만입니다.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-082",
+    "text": "직원이 친절하지 않아서 불쾌했어요.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-083",
+    "text": "품질이 좋지 않아서 실망했습니다.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-084",
+    "text": "사용법이 쉽지 않아서 불편해요.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-085",
+    "text": "포장이 깔끔하지 않아서 마음에 들지 않아요.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-086",
+    "text": "환불 처리가 만족스럽지 않습니다.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-087",
+    "text": "영화가 재미있지 않아서 지루했어요.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-088",
+    "text": "교환 과정이 간단하지 않아서 힘들었어요.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-089",
+    "text": "화면이 선명하지 않아서 답답해요.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-090",
+    "text": "음식이 맛있지 않아서 실망했어요.",
+    "label": 0,
+    "category": "negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-091",
+    "text": "상담원이 매우 불친절해요.",
+    "label": 0,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-092",
+    "text": "상품이 정말 형편없어요.",
+    "label": 0,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-093",
+    "text": "배송이 아주 느려서 화가 납니다.",
+    "label": 0,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-094",
+    "text": "이 영화는 정말 지루합니다.",
+    "label": 0,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-095",
+    "text": "음식이 너무 맛없어서 실망했어요.",
+    "label": 0,
+    "category": "intensifier",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-096",
+    "text": "이 상품이 나쁘지 않은 것은 아닙니다.",
+    "label": 0,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-097",
+    "text": "서비스가 불만스럽지 않은 것은 아니에요.",
+    "label": 0,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-098",
+    "text": "영화가 지루하지 않은 것은 아닙니다.",
+    "label": 0,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-099",
+    "text": "직원이 불친절하지 않은 것은 아니에요.",
+    "label": 0,
+    "category": "double_negation",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-100",
+    "text": "음식이 맛없지 않은 것은 아닙니다.",
+    "label": 0,
+    "category": "double_negation",
+    "source": "synthetic"
+  }
+]
