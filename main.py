@@ -1,11 +1,12 @@
 from src.load import load
+from src.extract import email
+from src.check import check
 
 def main():
     ext = load("extraction.json")
-    sen = load("sentiment.json")
+    # sen = load("sentiment.json")
 
-    print(f"정보 추출 데이터: {len(ext)}개")
-    print(f"감정 분석 데이터: {len(sen)}개")
+    check(ext, email, "email")
     
 
 if __name__ == "__main__":
