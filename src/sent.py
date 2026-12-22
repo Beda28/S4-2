@@ -14,7 +14,6 @@ def prep(data):
 
     return docs
 
-
 def adj(toks, i, val):
     amp  = ("매우", "정말", "아주", "너무")
     t    = toks[i]

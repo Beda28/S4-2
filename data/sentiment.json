@@ -698,5 +698,40 @@
     "label": 0,
     "category": "double_negation",
     "source": "synthetic"
+  },
+  {
+    "id": "sent-101",
+    "text": "이 제품은 추천할 수 없어요.",
+    "label": 0,
+    "category": "negation_scope",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-102",
+    "text": "불만이 전혀 없습니다.",
+    "label": 1,
+    "category": "negation_scope",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-103",
+    "text": "좋다는 말은 취소할게요.",
+    "label": 0,
+    "category": "retraction",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-104",
+    "text": "배송은 느렸지만 전체적으로는 만족합니다.",
+    "label": 1,
+    "category": "contrast",
+    "source": "synthetic"
+  },
+  {
+    "id": "sent-105",
+    "text": "상품이 마음에 들지 않아요.",
+    "label": 0,
+    "category": "phrase",
+    "source": "synthetic"
   }
 ]
